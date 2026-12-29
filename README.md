@@ -2,7 +2,7 @@
 
 Compare weather across Argentina’s grain-producing regions using production weights. Check the timing against sowing and grain filling.
 
-**Climate and water** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/equity-research-data)
+**Climate and water** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio)
 
 > **Download verified** · The live run produced 2 local file(s) and passed the runner’s output checks. This confirms retrieval at test time. It does not establish that every historical period is complete.
 
