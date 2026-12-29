@@ -1,0 +1,23 @@
+{
+  "name": "Argentina · Weather grain weighted",
+  "hosts": [
+    "power.larc.nasa.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "ar_weather_grain_weighted",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "AR_WEATHER_GRAIN_WEIGHTED_DAILY.csv",
+          "AR_WEATHER_GRAIN_WEIGHTED_PROVINCE_DAILY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
